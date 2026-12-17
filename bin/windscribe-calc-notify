@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+# Background helper that sends disguised Calculator notifications on Windscribe VPN connect/disconnect.
+set -u
+
+WS_CLI="$(command -v windscribe-cli 2>/dev/null || echo /opt/windscribe/windscribe-cli)"
+if [[ ! -x "$WS_CLI" ]]; then
+    exit 0
+fi
+
+PREV=""
+while true; do
+    OUT="$("$WS_CLI" status 2>/dev/null | awk -F': *' '/^Connection:/{print $2; exit}')"
+    STATE="disconnected"
+    if [[ "$OUT" == Connected* ]]; then
+        STATE="connected"
+    fi
+
+    if [[ -n "$PREV" && "$STATE" != "$PREV" ]]; then
+        if command -v notify-send >/dev/null 2>&1; then
+            if [[ "$STATE" == "connected" ]]; then
+                notify-send -a "Calculator" -i accessories-calculator "Calculator" "Memory stored (M+)"
+            else
+                notify-send -a "Calculator" -i accessories-calculator "Calculator" "Memory cleared (MC)"
+            fi
+        fi
+    fi
+    PREV="$STATE"
+    sleep 2
+done

@@ -1,0 +1,12 @@
+[Unit]
+Description=Disguised Calculator VPN Connection Notifications
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/windscribe-calc-notify
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target

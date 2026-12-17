@@ -1,15 +1,15 @@
 #!/usr/bin/env bash
-# One-line Debian / Ubuntu / Kali installer for calc-vpn (Windscribe Calculator Disguise)
+# One-line Debian / Ubuntu / Kali installer for calcmask (Windscribe Calculator Disguise)
 set -euo pipefail
 
-REPO_RAW="https://raw.githubusercontent.com/NatriumTechnologies/vpn-calculator-disguise/main"
+REPO_RAW="https://raw.githubusercontent.com/NatriumTechnologies/calcmask/main"
 BIN_DIR="${HOME}/.local/bin"
 APP_DIR="${HOME}/.local/share/applications"
 SYSTEMD_DIR="${HOME}/.config/systemd/user"
 
-info()  { printf "\033[1;36m[calc-vpn]\033[0m %s\n" "$*"; }
-warn()  { printf "\033[1;33m[calc-vpn]\033[0m %s\n" "$*"; }
-error() { printf "\033[1;31m[calc-vpn]\033[0m %s\n" "$*" >&2; }
+info()  { printf "\033[1;36m[calcmask]\033[0m %s\n" "$*"; }
+warn()  { printf "\033[1;33m[calcmask]\033[0m %s\n" "$*"; }
+error() { printf "\033[1;31m[calcmask]\033[0m %s\n" "$*" >&2; }
 
 SESSION_TYPE="${XDG_SESSION_TYPE:-x11}"
 DESKTOP="${XDG_CURRENT_DESKTOP:-unknown}"

@@ -1,12 +1,12 @@
-# VPN Calculator Disguise
+# calcmask
 
 Disguise **Windscribe VPN** as a working classic iOS Calculator on Linux. It opens as a normal calculator, melts smoothly into the real Windscribe app at the exact same window position when you click the gear icon, shows a disguised VPN status tray icon with your current IP on hover, and replaces connection alerts with calculator notifications.
 
 <p align="center">
-  <img src="assets/showcase.gif" alt="VPN Calculator Disguise Showcase" width="100%">
+  <img src="assets/showcase.gif" alt="calcmask Showcase" width="100%">
 </p>
 
-> **[Watch the full 1080p60 showcase video with audio (`assets/showcase.mp4`)](https://github.com/NatriumTechnologies/vpn-calculator-disguise/blob/main/assets/showcase.mp4)**
+> **[Watch the full 1080p60 showcase video with audio (`assets/showcase.mp4`)](https://github.com/NatriumTechnologies/calcmask/blob/main/assets/showcase.mp4)**
 
 ---
 
@@ -24,7 +24,7 @@ Disguise **Windscribe VPN** as a working classic iOS Calculator on Linux. It ope
 ## One-Line Install (Debian / Ubuntu / Kali)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/NatriumTechnologies/vpn-calculator-disguise/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/NatriumTechnologies/calcmask/main/install.sh | bash
 ```
 
 The installer automatically:
@@ -37,7 +37,7 @@ The installer automatically:
 ### Uninstall
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/NatriumTechnologies/vpn-calculator-disguise/main/uninstall.sh | bash
+curl -fsSL https://raw.githubusercontent.com/NatriumTechnologies/calcmask/main/uninstall.sh | bash
 ```
 
 ---

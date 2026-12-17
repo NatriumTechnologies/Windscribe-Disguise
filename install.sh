@@ -2,7 +2,7 @@
 # One-line Debian / Ubuntu / Kali installer for calc-vpn (Windscribe Calculator Disguise)
 set -euo pipefail
 
-REPO_RAW="https://raw.githubusercontent.com/NatriumTechnologies/calc-vpn/main"
+REPO_RAW="https://raw.githubusercontent.com/NatriumTechnologies/vpn-calculator-disguise/main"
 BIN_DIR="${HOME}/.local/bin"
 APP_DIR="${HOME}/.local/share/applications"
 SYSTEMD_DIR="${HOME}/.config/systemd/user"
@@ -105,7 +105,7 @@ fi
 # 6. Check Windscribe presence
 if [[ ! -x /opt/windscribe/Windscribe ]] && ! command -v windscribe >/dev/null 2>&1; then
     warn "Windscribe GUI was not found at /opt/windscribe/Windscribe."
-    warn "Install Windscribe for Linux (https://windscribe.com/download) — Calculator will work immediately once installed."
+    warn "Install Windscribe for Linux (https://windscribe.com/download). Calculator will work immediately once installed."
 fi
 
 info "Done! Launch 'Calculator' from your app menu (or run ${BIN_DIR}/calc-vpn-launcher)."
